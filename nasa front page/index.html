@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Space | Space Discovery</title>
+    <link rel="stylesheet" href="nasa.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="#" class="logo">
+        <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="Space logo">
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#missions">Missions</a>
+        <a href="#news">News & Events</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#universe">Universe</a>
+    </nav>
+
+    <div class="header-actions">
+        <button id="searchBtn" aria-label="Search">⌕</button>
+        <button id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+</header>
+
+<!-- SEARCH PANEL -->
+<div class="search-panel" id="searchPanel">
+    <input type="search" id="searchInput" placeholder="Search the universe...">
+    <button id="doSearch">SEARCH ↗</button>
+</div>
+
+<!-- HERO / FEATURED -->
+<main id="home">
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <span class="eyebrow">FEATURED • SPACE EXPLORATION</span>
+        <h1>THE UNIVERSE<br>IS YOURS TO<br><span>EXPLORE.</span></h1>
+        <p>
+            Discover the unknown. Explore distant worlds.
+            Experience the wonders of our universe.
+        </p>
+        <a href="#missions" class="red-btn">EXPLORE MORE ↗</a>
+    </div>
+
+    <div class="hero-caption">
+        <span>01 — FEATURED STORY</span>
+        <span>BEYOND OUR WORLD</span>
+    </div>
+</section>
+
+<!-- FEATURED STORIES -->
+<section class="featured section" id="news">
+    <div class="section-top">
+        <div>
+            <span class="eyebrow">DISCOVER THE LATEST</span>
+            <h2>Featured Stories<span class="red-dot">.</span></h2>
+        </div>
+        <a href="#latest" class="text-link">ALL STORIES ↗</a>
+    </div>
+
+    <div class="featured-grid">
+        <article class="story story-main">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200" alt="Deep space galaxy">
+            <div class="story-content">
+                <span>ASTRONOMY • 5 MIN READ</span>
+                <h3>Uncovering the Mysteries of Deep Space</h3>
+                <a href="#universe">DISCOVER MORE ↗</a>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900" alt="Earth">
+            <div class="story-content">
+                <span>PLANET EARTH</span>
+                <h3>A New Perspective on Our Home</h3>
+                <a href="#universe">READ STORY ↗</a>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=900" alt="Mars">
+            <div class="story-content">
+                <span>PLANETARY SCIENCE</span>
+                <h3>Exploring the Red Planet</h3>
+                <a href="#missions">READ STORY ↗</a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- LATEST NEWS -->
+<section class="latest section" id="latest">
+    <div class="section-top">
+        <div>
+            <span class="eyebrow">STAY INFORMED</span>
+            <h2>Latest News<span class="red-dot">.</span></h2>
+        </div>
+        <a href="#missions" class="text-link">EXPLORE ALL ↗</a>
+    </div>
+
+    <div class="news-layout">
+        <article class="news-feature">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200" alt="Planet Earth">
+            <div class="news-feature-content">
+                <span>SPACE TECHNOLOGY</span>
+                <h3>Our Journey to Understand the Universe Continues</h3>
+                <p>Discover the science, technology and people making space exploration possible.</p>
+                <a href="#missions" class="text-link">READ FULL STORY ↗</a>
+            </div>
+        </article>
+
+        <div class="news-list">
+            <article class="news-item">
+                <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=500" alt="Planet">
+                <div>
+                    <span>OUR SOLAR SYSTEM</span>
+                    <h3>Discover the Worlds Around Us</h3>
+                    <small>SPACE DISCOVERY</small>
+                </div>
+            </article>
+
+            <article class="news-item">
+                <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?w=500" alt="Space">
+                <div>
+                    <span>ASTRONOMY</span>
+                    <h3>Looking Beyond the Stars</h3>
+                    <small>UNIVERSE</small>
+                </div>
+            </article>
+
+            <article class="news-item">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500" alt="Earth">
+                <div>
+                    <span>EARTH SCIENCE</span>
+                    <h3>Understanding Our Planet</h3>
+                    <small>SCIENCE</small>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- MISSIONS -->
+<section class="mission" id="missions">
+    <div class="mission-image"></div>
+    <div class="mission-content">
+        <span class="eyebrow">GO BEYOND EARTH</span>
+        <h2>THE NEXT<br>GIANT LEAP<span>.</span></h2>
+        <p>
+            Every mission takes us further into the unknown.
+            Discover the spacecraft, explorers and technologies
+            shaping humanity's future in space.
+        </p>
+        <a href="#universe" class="red-btn">EXPLORE MISSIONS ↗</a>
+    </div>
+</section>
+
+<!-- NASA PLUS STYLE VIDEO SECTION -->
+<section class="multimedia section" id="multimedia">
+    <div class="section-top">
+        <div>
+            <span class="eyebrow">WATCH • LEARN • DISCOVER</span>
+            <h2>Space Multimedia<span class="red-dot">.</span></h2>
+        </div>
+        <span class="live-label">● SPACE CONTENT</span>
+    </div>
+
+    <div class="media-grid">
+        <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1000" alt="Earth">
+            <div class="play-icon">▶</div>
+            <h3>Our Planet From Space</h3>
+        </article>
+
+        <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1000" alt="Galaxy">
+            <div class="play-icon">▶</div>
+            <h3>Journey Through the Galaxy</h3>
+        </article>
+    </div>
+</section>
+
+<!-- UNIVERSE -->
+<section class="universe section" id="universe">
+    <div class="section-top">
+        <div>
+            <span class="eyebrow">EXPLORE THE UNKNOWN</span>
+            <h2>Welcome to the Universe<span class="red-dot">.</span></h2>
+        </div>
+    </div>
+
+    <div class="universe-grid">
+        <a href="#gallery" class="universe-card">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800" alt="Black hole">
+            <h3>Black Holes ↗</h3>
+        </a>
+
+        <a href="#gallery" class="universe-card">
+            <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800" alt="Planets">
+            <h3>Exoplanets ↗</h3>
+        </a>
+
+        <a href="#gallery" class="universe-card">
+            <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?w=800" alt="Stars">
+            <h3>Stars & Galaxies ↗</h3>
+        </a>
+    </div>
+</section>
+
+<!-- IMAGE OF THE DAY -->
+<section class="image-day" id="gallery">
+    <div class="image-day-photo"></div>
+
+    <div class="image-day-content">
+        <span class="eyebrow">TODAY • SPACE PHOTOGRAPHY</span>
+        <h2>Image of<br>the Day<span>.</span></h2>
+        <p>
+            A window into the extraordinary beauty
+            and mystery of the cosmos.
+        </p>
+        <a href="https://images.nasa.gov/" target="_blank" rel="noopener" class="red-btn">
+            EXPLORE SPACE IMAGES ↗
+        </a>
+    </div>
+</section>
+
+<!-- MORE IMAGES -->
+<section class="gallery-section section">
+    <div class="section-top">
+        <div>
+            <span class="eyebrow">THE COSMOS IN PICTURES</span>
+            <h2>More Space Images<span class="red-dot">.</span></h2>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800" alt="Galaxy">
+        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800" alt="Earth">
+        <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?w=800" alt="Stars">
+        <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=800" alt="Mars">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="Logo">
+            <h3>EXPLORE THE<br><span>UNKNOWN.</span></h3>
+            <p>Discover. Explore. Inspire.</p>
+        </div>
+
+        <div class="footer-column">
+            <h4>EXPLORE</h4>
+            <a href="#missions">Missions</a>
+            <a href="#universe">Universe</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>DISCOVER</h4>
+            <a href="#news">Latest News</a>
+            <a href="#multimedia">Multimedia</a>
+            <a href="#home">Home</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>CONNECT</h4>
+            <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA Website</a>
+            <a href="https://images.nasa.gov/" target="_blank" rel="noopener">NASA Images</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Space Discovery. Independent educational design, not an official NASA website.</p>
+        <a href="#home">BACK TO TOP ↑</a>
+    </div>
+</footer>
+
+<script src="nasa.js"></script>
+</body>
+</html>
